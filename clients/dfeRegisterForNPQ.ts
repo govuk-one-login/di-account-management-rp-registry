@@ -17,7 +17,7 @@ const dfeRegisterForNPQ: Client = {
       header: "Register for a national professional qualification (NPQ)",
       description: "Check your NPQ registration details and the outcome for courses you’ve completed.",
       linkText: "Go to your NPQ account",
-      linkUrl: "https://register-national-professional-qualifications.education.gov.uk/sign-in",
+      linkUrl: "https://register-national-professional-qualifications.education.gov.uk",
       startUrl: "https://register-national-professional-qualifications.education.gov.uk",
       startText: "Register for a national professional qualification (NPQ)",
     },

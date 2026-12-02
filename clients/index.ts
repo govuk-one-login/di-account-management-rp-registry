@@ -131,6 +131,8 @@ import ofgemBoilerUpgrade from "./ofgemBoilerUpgrade";
 import ruralPaymentsService from "./ruralPaymentsService";
 import mojPowerOfAttorney from "./mojPowerOfAttorney";
 import applyArmedForcesCompensation from "./applyArmedForcesCompensation";
+import modPropertyChangeForm from "./modPropertyChangeForm";
+import dwpPensionCreditHousingBenefit from "./dwpPensionCreditHousingBenefit";
 
 export {
   _testClient,
@@ -266,4 +268,6 @@ export {
   ruralPaymentsService,
   mojPowerOfAttorney,
   applyArmedForcesCompensation,
+  dwpPensionCreditHousingBenefit,
+  modPropertyChangeForm,
 };

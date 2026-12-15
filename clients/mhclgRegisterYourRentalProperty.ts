@@ -22,7 +22,7 @@ const mhclgRegisterYourRentalProperty: Client = {
       startText: "Register your rental property",
     },
   },
-  isOffboarded: false,
+  isOffboarded: true, // set this as offboarded temporarily to stop alarms over the code freeze
 };
 
 export default mhclgRegisterYourRentalProperty;

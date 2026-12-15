@@ -133,6 +133,7 @@ import mojPowerOfAttorney from "./mojPowerOfAttorney";
 import applyArmedForcesCompensation from "./applyArmedForcesCompensation";
 import modPropertyChangeForm from "./modPropertyChangeForm";
 import dwpPensionCreditHousingBenefit from "./dwpPensionCreditHousingBenefit";
+import mhclgRegisterYourRentalProperty from "./mhclgRegisterYourRentalProperty";
 
 export {
   _testClient,
@@ -270,4 +271,5 @@ export {
   applyArmedForcesCompensation,
   dwpPensionCreditHousingBenefit,
   modPropertyChangeForm,
+  mhclgRegisterYourRentalProperty,
 };
